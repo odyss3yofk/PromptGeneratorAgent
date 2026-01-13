@@ -1,0 +1,14 @@
+
+--- Authentication Error Log 2026-01-13 19:30:28 ---
+[
+  {
+    "timestamp": "2026-01-13T14:00:27.300Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "f29247b6-ffba-4c71-8cba-efd2a8c0039f.2C975482FE07F235568656AE25F761FEBE19BD2C6000A785F06117F5D7D0B9B7",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets AutomationSolutions",
+      "state": "iIN9GUPjaKLhjnlrBdg7D4v_7BnY29Omub66k56Jfn0",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]

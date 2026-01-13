@@ -1,0 +1,8 @@
+{
+  "domain": "E-commerce",
+  "pillar": "Customer Support",
+  "category": "Returns",
+  "sub_category": "Refund Process",
+  "prompt_count_target": 2,
+  "prompt_pattern": "How do I [action] for a [item]?"
+}

@@ -1,0 +1,48 @@
+{
+    "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+    "$id": "entry-points.json",
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "a20fcbd7-2856-432f-838b-1b2c6190e1b2",
+            "type": "agent",
+            "input": {
+        "type": "object",
+        "properties": {
+          "domain": { "type": "string", "title": "Domain" },
+          "pillar": { "type": "string", "title": "Pillar" },
+          "category": { "type": "string", "title": "Category" },
+          "sub_category": { "type": "string", "title": "Sub-category" },
+          "prompt_count_target": {
+            "type": "integer",
+            "title": "Prompt Count Target",
+            "minimum": 1
+          },
+          "prompt_pattern": {
+            "type": "string",
+            "title": "Prompt Pattern"
+          }
+        },
+        "required": [
+          "domain",
+          "pillar",
+          "category",
+          "sub_category",
+          "prompt_count_target",
+          "prompt_pattern"
+        ]
+      },
+
+      "output": {
+        "type": "object",
+        "properties": {
+          "generated_prompts": {
+            "type": "array",
+            "items": { "type": "string" },
+            "title": "Generated Prompts"
+          }
+        }
+      }
+    }
+  ]
+}
